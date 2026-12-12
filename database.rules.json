@@ -1,0 +1,17 @@
+{
+  "rules": {
+    "canvas": {
+      ".read": "auth != null",
+      "activeStrokes": {
+        "$uid": {
+          ".write": "auth != null && auth.uid === $uid"
+        }
+      },
+      "strokes": {
+        "$strokeId": {
+          ".write": "auth != null && (!data.exists() ? newData.child('ownerUid').val() === auth.uid : data.child('ownerUid').val() === auth.uid && (!newData.exists() || newData.child('ownerUid').val() === auth.uid))"
+        }
+      }
+    }
+  }
+}

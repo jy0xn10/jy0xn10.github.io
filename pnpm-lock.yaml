@@ -8,6 +8,9 @@ importers:
 
   .:
     dependencies:
+      atrament:
+        specifier: ^5.1.0
+        version: 5.1.0
       firebase:
         specifier: ^13.1.0
         version: 13.1.0
@@ -1678,6 +1681,9 @@ packages:
 
   asynckit@0.4.0:
     resolution: {integrity: sha512-Oei9OH4tRh0YqU3GxhX79dM/mwVgvbZJaSNaRk+bshkj0S5cfHcgYakreBjrHwatXKbz+IoIdYLxrKim2MjW0Q==}
+
+  atrament@5.1.0:
+    resolution: {integrity: sha512-HCwK0o6pqtMN8yjBr3gUiOQKDsPomaz99HhUrWp2r+Lhb8j3uAklbbWlkYkKNiBW5S2OL0ohapWeiEddSG5Beg==}
 
   autoprefixer@10.6.2:
     resolution: {integrity: sha512-VOw9/yGTGwPPgzFcODtcv6zhEPIeIWkRSe10L2ri2f5vZ7ID7lCt6jZzRF5/ubgOZ+szYydmEF5AYsA5jxX1tA==}
@@ -6874,6 +6880,8 @@ snapshots:
   async@3.2.6: {}
 
   asynckit@0.4.0: {}
+
+  atrament@5.1.0: {}
 
   autoprefixer@10.6.2(postcss@8.5.32):
     dependencies:
